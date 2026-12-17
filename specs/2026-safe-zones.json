@@ -1,0 +1,99 @@
+{
+  "version": "2026.12",
+  "source": "https://safezoneoverlay.com/social-media-safe-zone-sizes/",
+  "verticalCanvas": {
+    "hd": { "width": 1080, "height": 1920 },
+    "uhd4k": { "width": 2160, "height": 3840, "scaleFactor": 2 },
+    "instagramProfileGridCrop3x4": { "x": 0, "y": 240, "width": 1080, "height": 1440 },
+    "tallPhone20x9SideCropPx": 108,
+    "expandedCaptionExtraBottomPx": 110
+  },
+  "verticalPlatforms": {
+    "tiktok": {
+      "name": "TikTok Organic",
+      "strict": { "top": 240, "bottom": 660, "left": 120, "right": 180 },
+      "organic": { "top": 150, "bottom": 420, "left": 40, "right": 140 },
+      "toolUrl": "https://safezoneoverlay.com/tiktok-safe-zone/"
+    },
+    "tiktok-ads": {
+      "name": "TikTok Ads (In-Feed / Spark / Shop Anchor)",
+      "strict": { "top": 240, "bottom": 660, "left": 120, "right": 180 },
+      "organic": { "top": 150, "bottom": 520, "left": 40, "right": 140 },
+      "shopAnchorExtraBottomPx": { "strict": 120, "organic": 100 },
+      "toolUrl": "https://safezoneoverlay.com/tiktok-ads-safe-zone/"
+    },
+    "instagram-reels": {
+      "name": "Instagram Reels",
+      "strict": { "top": 250, "bottom": 620, "left": 108, "right": 180 },
+      "organic": { "top": 220, "bottom": 440, "left": 40, "right": 140 },
+      "toolUrl": "https://safezoneoverlay.com/instagram-reels-safe-zone/"
+    },
+    "instagram-stories": {
+      "name": "Instagram Stories",
+      "strict": { "top": 270, "bottom": 380, "left": 65, "right": 65 },
+      "organic": { "top": 250, "bottom": 250, "left": 40, "right": 40 },
+      "toolUrl": "https://safezoneoverlay.com/instagram-stories-safe-zone/"
+    },
+    "youtube-shorts": {
+      "name": "YouTube Shorts",
+      "strict": { "top": 220, "bottom": 560, "left": 90, "right": 180 },
+      "organic": { "top": 140, "bottom": 380, "left": 40, "right": 140 },
+      "toolUrl": "https://safezoneoverlay.com/youtube-shorts-safe-zone/"
+    },
+    "facebook-reels": {
+      "name": "Facebook Reels",
+      "strict": { "top": 270, "bottom": 672, "left": 108, "right": 180 },
+      "organic": { "top": 220, "bottom": 480, "left": 40, "right": 140 },
+      "toolUrl": "https://safezoneoverlay.com/facebook-reels-safe-zone/"
+    },
+    "universal-3in1": {
+      "name": "Universal 3-in-1 (TikTok + Reels + Shorts Intersection)",
+      "strict": { "top": 250, "bottom": 660, "left": 120, "right": 180 },
+      "organic": { "top": 220, "bottom": 440, "left": 40, "right": 140 },
+      "toolUrl": "https://safezoneoverlay.com/universal-safe-zone/"
+    },
+    "meta-ads": {
+      "name": "Meta Ads (IG + FB Advantage+)",
+      "strict": { "top": 269, "bottom": 672, "left": 65, "right": 180 },
+      "organic": { "top": 269, "bottom": 384, "left": 65, "right": 65 },
+      "shopAnchorExtraBottomPx": { "strict": 96, "organic": 96 },
+      "toolUrl": "https://safezoneoverlay.com/meta-ads-safe-zone/"
+    },
+    "linkedin-video": {
+      "name": "LinkedIn Vertical Video",
+      "strict": { "top": 200, "bottom": 580, "left": 65, "right": 165 },
+      "organic": { "top": 160, "bottom": 440, "left": 48, "right": 140 },
+      "toolUrl": "https://safezoneoverlay.com/linkedin-video-safe-zone/"
+    },
+    "snapchat": {
+      "name": "Snapchat Spotlight & Ads",
+      "strict": { "top": 220, "bottom": 480, "left": 65, "right": 165 },
+      "organic": { "top": 180, "bottom": 340, "left": 48, "right": 135 },
+      "toolUrl": "https://safezoneoverlay.com/snapchat-safe-zone/"
+    },
+    "spotify-canvas": {
+      "name": "Spotify Canvas",
+      "strict": { "top": 210, "bottom": 620, "left": 110, "right": 110 },
+      "organic": { "top": 170, "bottom": 520, "left": 60, "right": 60 },
+      "toolUrl": "https://safezoneoverlay.com/spotify-canvas-safe-zone/"
+    }
+  },
+  "youtube16x9": {
+    "thumbnail": {
+      "canvas": { "width": 1280, "height": 720 },
+      "outerMarginPx": { "x": 64, "y": 36 },
+      "timestampDangerBox": { "x": 930, "y": 560, "width": 350, "height": 160 },
+      "hoverPillsDangerBox": { "x": 1124, "y": 28, "width": 128, "height": 168 },
+      "mobileMaxBytes": 2097152,
+      "toolUrl": "https://safezoneoverlay.com/youtube-thumbnail-safe-zone/"
+    },
+    "banner": {
+      "canvas": { "width": 2560, "height": 1440 },
+      "mobileSafeCore": { "x": 507, "y": 509, "width": 1546, "height": 423 },
+      "tabletCrop": { "x": 353, "y": 509, "width": 1855, "height": 423 },
+      "desktopStrip": { "x": 0, "y": 509, "width": 2560, "height": 423 },
+      "maxBytes": 6291456,
+      "toolUrl": "https://safezoneoverlay.com/youtube-banner-safe-zone/"
+    }
+  }
+}

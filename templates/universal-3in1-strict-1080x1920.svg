@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1920" width="1080" height="1920">
+  <title>Universal 3-in-1 Safe Zone Overlay (2026 Strict Ads - 1080x1920)</title>
+  <g id="danger-zones" fill="#F9411E" fill-opacity="0.28">
+    <!-- Top 250px -->
+    <rect x="0" y="0" width="1080" height="250" />
+    <!-- Bottom 660px -->
+    <rect x="0" y="1260" width="1080" height="660" />
+    <!-- Left 120px -->
+    <rect x="0" y="250" width="120" height="1010" />
+    <!-- Right 180px -->
+    <rect x="900" y="250" width="180" height="1010" />
+  </g>
+  <g id="ig-3x4-profile-crop">
+    <rect x="1" y="240" width="1078" height="1440" fill="none" stroke="#F59E0B" stroke-width="3" stroke-dasharray="16 10" />
+  </g>
+  <g id="safe-boundary">
+    <rect x="120" y="250" width="780" height="1010" fill="none" stroke="#10B981" stroke-width="4" />
+    <text x="510" y="295" text-anchor="middle" fill="#10B981" font-family="monospace" font-size="28" font-weight="700">UNIVERSAL 3-IN-1 SAFE BOX: 780x1010px (STRICT ADS)</text>
+  </g>
+</svg>
