@@ -4,6 +4,14 @@ Machine-readable JSON specifications and transparent SVG safe-zone guides for **
 
 Maintained by **[SafeZoneOverlay](https://safezoneoverlay.com/)** — a free, 100% client-side safe-zone monitor, `.SRT` subtitle collision checker, NLE template exporter, and image/carousel splitter with zero server uploads.
 
+## Try a six-second caption exercise
+
+Can a second line cover text that was clear on the first line? Test the same two captions against a vertical guide in Premiere Pro, Final Cut Pro or a browser.
+
+**[Download the vertical guide kit](https://github.com/Muzammil309/social-safe-zone-specs/releases/download/editor-kit-v1/vertical-guide-kit.zip)** · [Read the lesson](editor-kit/README.md) · [Inspect all 16 coordinate sets](editor-kit/guide-coordinates.csv)
+
+The kit includes four transparent PNGs, a subtitle file and reproducible guide coordinates. The margins are our planning estimates. Check the actual app preview for your placement, caption length and device.
+
 ## Interactive Tools (Zero Uploads, Browser-Local)
 
 - **[Universal 9:16 Safe-Zone Monitor & NLE Exporter](https://safezoneoverlay.com/)** — Drop local MP4/MOV/PNG files + `.SRT` captions, preview all 11 platforms, and export 4K PNGs, layered SVGs, and Video QA Contact Sheets.

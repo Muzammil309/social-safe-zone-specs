@@ -1,0 +1,14 @@
+SafeZoneOverlay | Vertical guide kit | 25 December 2026
+
+Orange marks the strict box. Mint marks the organic box. The four PNGs are fixed universal presets independent of your browser settings. Each combines the largest margin on each edge across TikTok, Reels and Shorts.
+
+Premiere Pro: use the CSV row for your sequence. Add vertical guides from the left and horizontal guides from the top in pixels. Alternatively place a matching PNG above the footage and hide that track before export.
+https://safezoneoverlay.com/premiere-pro-safe-zone-overlay/#guide-test
+
+Final Cut Pro for Mac: open the viewer View menu, choose Choose Custom Overlay, then Add Custom Overlay. Select one PNG at the project resolution. Toggle Show Custom Overlay to compare.
+https://safezoneoverlay.com/final-cut-pro-safe-zone-overlay/#guide-test
+
+Exercise: import practice.srt at https://safezoneoverlay.com/subtitle-safe-zone-checker/?preset=universal&spec=strict
+Compare the first cue with the vertical center at 63% and 60%. The two-line estimate crosses the strict bottom edge at 63% and clears it at 60%. Your own font and spacing may differ.
+
+All coordinates are planning estimates in sequence pixels. Check the final app preview. You may use these files in personal and commercial edits and share this unmodified kit with students or colleagues.

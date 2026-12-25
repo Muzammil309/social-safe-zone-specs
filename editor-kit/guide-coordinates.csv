@@ -1,0 +1,17 @@
+preset,mode,width,height,vertical_left_x,vertical_right_x,horizontal_top_y,horizontal_bottom_y
+universal,strict,1080,1920,120,900,250,1260
+tiktok,strict,1080,1920,120,900,240,1260
+reels,strict,1080,1920,108,900,250,1300
+shorts,strict,1080,1920,90,900,220,1360
+universal,strict,2160,3840,240,1800,500,2520
+tiktok,strict,2160,3840,240,1800,480,2520
+reels,strict,2160,3840,216,1800,500,2600
+shorts,strict,2160,3840,180,1800,440,2720
+universal,organic,1080,1920,40,940,220,1480
+tiktok,organic,1080,1920,40,940,150,1500
+reels,organic,1080,1920,40,940,220,1480
+shorts,organic,1080,1920,40,940,140,1540
+universal,organic,2160,3840,80,1880,440,2960
+tiktok,organic,2160,3840,80,1880,300,3000
+reels,organic,2160,3840,80,1880,440,2960
+shorts,organic,2160,3840,80,1880,280,3080
